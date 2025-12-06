@@ -1,0 +1,9 @@
+﻿node_modules/
+.expo/
+.expo-shared/
+dist/
+web-build/
+*.orig.*
+.DS_Store
+*.pem
+.env*.local
